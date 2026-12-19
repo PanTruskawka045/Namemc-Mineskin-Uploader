@@ -1,0 +1,64 @@
+:root {
+    color-scheme: light dark;
+    font: 16px/1.6 system-ui, sans-serif;
+}
+
+body {
+    max-width: 640px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #64748b;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #166534;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #0ea5e9;
+    outline-offset: 3px;
+}
+
+a {
+    color: inherit;
+}
+
+#key-help,
+.note {
+    font-size: 0.875rem;
+}
+
+#status {
+    min-height: 1.6em;
+}

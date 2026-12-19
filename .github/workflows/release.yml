@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Read version and run tests
+        run: |
+          echo "RELEASE_TAG=v$(node -p 'require("./manifest.json").version')" >> "$GITHUB_ENV"
+          node --test tests/*.test.cjs
+
+      - name: Package extension
+        run: |
+          zip -r "$RUNNER_TEMP/namemc-mineskin.zip" manifest.json _locales background content options
+          unzip -t "$RUNNER_TEMP/namemc-mineskin.zip"
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create "$RELEASE_TAG" "$RUNNER_TEMP/namemc-mineskin.zip" \
+            --target "$GITHUB_SHA" --title "$RELEASE_TAG" --generate-notes \
+            --draft=false --prerelease=false

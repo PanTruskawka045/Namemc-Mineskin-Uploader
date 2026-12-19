@@ -1,0 +1,221 @@
+{
+  "languageCode": {
+    "message": "pl"
+  },
+  "extensionDescription": {
+    "message": "Pobiera skiny z viewera NameMC, wysyła do MineSkin i zapamiętuje linki."
+  },
+  "actionTitle": {
+    "message": "Ustaw klucz API MineSkin"
+  },
+  "optionsTitle": {
+    "message": "Ustawienia NameMC → MineSkin"
+  },
+  "optionsIntro": {
+    "message": "Zapisz klucz API, a następnie kliknij przycisk MineSkin w rogu viewera na stronie skina lub profilu NameMC."
+  },
+  "apiKeyLabel": {
+    "message": "Klucz API MineSkin"
+  },
+  "apiKeyHelp": {
+    "message": "Wklej sam klucz, bez prefiksu „Bearer”. Puste pole przy zapisie usuwa klucz."
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "createApiKey": {
+    "message": "Utwórz klucz w MineSkin ↗"
+  },
+  "privacyNote": {
+    "message": "Klucz jest zapisany lokalnie w profilu przeglądarki, bez synchronizacji. Wtyczka wysyła go wyłącznie do API MineSkin. Skiny otrzymują widoczność „unlisted” — dostępne przez link."
+  },
+  "cacheTitle": {
+    "message": "Cache skinów"
+  },
+  "cacheHelp": {
+    "message": "Usuń zapamiętane linki, texture/signature i identyfikatory zadań. Klucz API pozostanie zapisany."
+  },
+  "clearCache": {
+    "message": "Wyczyść cały cache"
+  },
+  "settingsReadFailed": {
+    "message": "Nie udało się odczytać ustawień. Otwórz tę stronę z menu rozszerzenia."
+  },
+  "apiKeyInvalid": {
+    "message": "Klucz nie może zawierać spacji ani prefiksu Bearer."
+  },
+  "apiKeySaved": {
+    "message": "Klucz zapisany lokalnie. Możesz wrócić do NameMC."
+  },
+  "apiKeyRemoved": {
+    "message": "Klucz został usunięty."
+  },
+  "settingsSaveFailed": {
+    "message": "Nie udało się zapisać ustawień. Spróbuj ponownie."
+  },
+  "cacheCleared": {
+    "message": "Cache został wyczyszczony. Klucz API pozostaje zapisany."
+  },
+  "cacheClearFailed": {
+    "message": "Nie udało się wyczyścić cache. Spróbuj ponownie."
+  },
+  "operationFailed": {
+    "message": "Nie udało się wykonać operacji. Spróbuj ponownie."
+  },
+  "pageOnly": {
+    "message": "Ta operacja jest dostępna tylko na stronie skina lub profilu NameMC."
+  },
+  "viewerSkinUnavailable": {
+    "message": "Nie można odczytać wybranego skina z viewera NameMC."
+  },
+  "invalidJob": {
+    "message": "Nieprawidłowy identyfikator zadania MineSkin."
+  },
+  "jobMismatch": {
+    "message": "To zadanie MineSkin nie jest przypisane do wybranego skina."
+  },
+  "missingApiKey": {
+    "message": "Brak klucza API MineSkin. Zapisz go w ustawieniach wtyczki."
+  },
+  "skinFailed": {
+    "message": "MineSkin nie mógł przetworzyć skina."
+  },
+  "jobSaveFailed": {
+    "message": "MineSkin przyjął zadanie, ale nie udało się go zapamiętać. Sprawdź MineSkin przed ponowieniem."
+  },
+  "unknownJob": {
+    "message": "MineSkin zwrócił nieznany status zadania."
+  },
+  "textureLoadFailed": {
+    "message": "Nie udało się pobrać texture/signature. $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "textureMissing": {
+    "message": "MineSkin nie zwrócił danych texture/signature. Spróbuj pobrać dane ponownie."
+  },
+  "cacheSaveFailed": {
+    "message": "Nie udało się zapamiętać danych. Skopiuj je przed odświeżeniem strony."
+  },
+  "queueNoResponse": {
+    "message": "Brak odpowiedzi MineSkin. Zadanie mogło zostać przyjęte — sprawdź MineSkin przed ponowieniem."
+  },
+  "dataReadFailed": {
+    "message": "Nie udało się odczytać danych z MineSkin. Spróbuj ponownie."
+  },
+  "accessDenied": {
+    "message": "MineSkin odmówił dostępu. Sprawdź klucz API i jego uprawnienia."
+  },
+  "rateSeconds": {
+    "message": "Limit zapytań MineSkin. Spróbuj ponownie za $value$ s.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "rateLimit": {
+    "message": "Limit zapytań MineSkin. Odczekaj chwilę przed ponowieniem."
+  },
+  "requestFailed": {
+    "message": "MineSkin nie mógł przetworzyć żądania (HTTP $value$).",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "launcherLabel": {
+    "message": "MineSkin — dane i wysyłka skina"
+  },
+  "closeModal": {
+    "message": "Zamknij MineSkin"
+  },
+  "openSkin": {
+    "message": "Otwórz skin w MineSkin ↗"
+  },
+  "textureLabel": {
+    "message": "Texture (wartość)"
+  },
+  "signatureLabel": {
+    "message": "Podpis (signature)"
+  },
+  "copy": {
+    "message": "Kopiuj"
+  },
+  "copyField": {
+    "message": "Kopiuj $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied": {
+    "message": "Skopiowano $value$ do schowka.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Nie udało się skopiować. Skopiuj zaznaczoną wartość ręcznie (Ctrl+C)."
+  },
+  "upload": {
+    "message": "Wyślij do MineSkin"
+  },
+  "download": {
+    "message": "Pobierz PNG"
+  },
+  "settingsLink": {
+    "message": "Ustawienia / klucz API ↗"
+  },
+  "readingSkin": {
+    "message": "Odczytywanie danych skina…"
+  },
+  "sendingSkin": {
+    "message": "Wysyłanie skina do MineSkin…"
+  },
+  "waitingSkin": {
+    "message": "Skin w kolejce MineSkin. Oczekiwanie na wynik…"
+  },
+  "receivingSkin": {
+    "message": "Odbieranie wyniku z MineSkin…"
+  },
+  "readyToUpload": {
+    "message": "Możesz wysłać wybrany skin do MineSkin."
+  },
+  "retryDetails": {
+    "message": "Ponów pobieranie danych"
+  },
+  "skinReady": {
+    "message": "Skin gotowy. Skopiuj texture i signature lub otwórz link MineSkin."
+  },
+  "connectionLost": {
+    "message": "Utracono połączenie z wtyczką. Odśwież stronę i sprawdź MineSkin przed ponowieniem."
+  },
+  "selectedSkin": {
+    "message": "Skin NameMC: $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "openSettingsFailed": {
+    "message": "Nie udało się otworzyć ustawień."
+  },
+  "reloadPage": {
+    "message": "Odśwież stronę po przeładowaniu wtyczki."
+  },
+  "downloadFailed": {
+    "message": "Nie udało się pobrać skina."
+  },
+  "downloadReloadFailed": {
+    "message": "Nie udało się pobrać skina. Odśwież stronę po przeładowaniu wtyczki."
+  }
+}

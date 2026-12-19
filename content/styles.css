@@ -1,0 +1,109 @@
+#namemc-mineskin-button {
+    color: #fff;
+}
+
+#namemc-mineskin-dialog {
+    box-sizing: border-box;
+    width: min(660px, calc(100vw - 32px));
+    max-height: calc(100dvh - 32px);
+    margin: auto;
+    padding: 24px;
+    border: 1px solid var(--bs-border-color, #64748b);
+    border-radius: 12px;
+    background: var(--bs-body-bg, #fff);
+    color: var(--bs-body-color, #212529);
+    font: 15px/1.6 system-ui, sans-serif;
+    text-align: left;
+    overflow: auto;
+}
+
+#namemc-mineskin-dialog::backdrop {
+    background: rgb(0 0 0 / 65%);
+}
+
+#namemc-mineskin-dialog [hidden] {
+    display: none !important;
+}
+
+#namemc-mineskin-dialog header,
+#namemc-mineskin-dialog .mineskin-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#namemc-mineskin-dialog header {
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+#namemc-mineskin-dialog h2 {
+    margin: 0;
+    color: inherit;
+    font: 600 24px/1.4 system-ui, sans-serif;
+}
+
+#namemc-mineskin-dialog .mineskin-close {
+    padding: 0 8px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: 28px/1.2 system-ui, sans-serif;
+    cursor: pointer;
+}
+
+#namemc-mineskin-dialog .mineskin-selected {
+    margin: 0 0 20px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+#namemc-mineskin-dialog label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: 600;
+}
+
+#namemc-mineskin-dialog .mineskin-value {
+    display: flex;
+    gap: 8px;
+}
+
+#namemc-mineskin-dialog .mineskin-value button {
+    flex-shrink: 0;
+}
+
+#namemc-mineskin-dialog input {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid var(--bs-border-color, #64748b);
+    border-radius: 6px;
+    background: var(--bs-tertiary-bg, #f8fafc);
+    color: inherit;
+    font: 12px/1.5 ui-monospace, monospace;
+}
+
+#namemc-mineskin-dialog .mineskin-actions {
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+#namemc-mineskin-dialog a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+#namemc-mineskin-dialog button {
+    font-family: inherit;
+}
+
+#namemc-mineskin-button:focus-visible,
+#namemc-mineskin-dialog :focus-visible {
+    outline: 3px solid #0ea5e9;
+    outline-offset: 3px;
+}

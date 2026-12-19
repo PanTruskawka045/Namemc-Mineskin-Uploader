@@ -1,0 +1,221 @@
+{
+  "languageCode": {
+    "message": "en"
+  },
+  "extensionDescription": {
+    "message": "Download skins from the NameMC viewer, upload them to MineSkin and remember the links."
+  },
+  "actionTitle": {
+    "message": "Set your MineSkin API key"
+  },
+  "optionsTitle": {
+    "message": "NameMC → MineSkin settings"
+  },
+  "optionsIntro": {
+    "message": "Save your API key, then click the MineSkin button in the corner of the viewer on a NameMC skin or profile page."
+  },
+  "apiKeyLabel": {
+    "message": "MineSkin API key"
+  },
+  "apiKeyHelp": {
+    "message": "Paste only the key, without the “Bearer” prefix. Saving an empty field removes the key."
+  },
+  "save": {
+    "message": "Save"
+  },
+  "createApiKey": {
+    "message": "Create a MineSkin API key ↗"
+  },
+  "privacyNote": {
+    "message": "The key is saved locally in your browser profile without syncing. The extension sends it only to the MineSkin API. Skins are unlisted and accessible by link."
+  },
+  "cacheTitle": {
+    "message": "Skin cache"
+  },
+  "cacheHelp": {
+    "message": "Remove saved links, texture/signature data and job IDs. Your API key will remain saved."
+  },
+  "clearCache": {
+    "message": "Clear all cache"
+  },
+  "settingsReadFailed": {
+    "message": "Could not read the settings. Open this page from the extension menu."
+  },
+  "apiKeyInvalid": {
+    "message": "The key must not contain spaces or the Bearer prefix."
+  },
+  "apiKeySaved": {
+    "message": "Key saved locally. You can return to NameMC."
+  },
+  "apiKeyRemoved": {
+    "message": "Key removed."
+  },
+  "settingsSaveFailed": {
+    "message": "Could not save the settings. Try again."
+  },
+  "cacheCleared": {
+    "message": "Cache cleared. Your API key is still saved."
+  },
+  "cacheClearFailed": {
+    "message": "Could not clear the cache. Try again."
+  },
+  "operationFailed": {
+    "message": "Could not complete the operation. Try again."
+  },
+  "pageOnly": {
+    "message": "This action is only available on a NameMC skin or profile page."
+  },
+  "viewerSkinUnavailable": {
+    "message": "Could not read the selected skin from the NameMC viewer."
+  },
+  "invalidJob": {
+    "message": "Invalid MineSkin job ID."
+  },
+  "jobMismatch": {
+    "message": "This MineSkin job does not belong to the selected skin."
+  },
+  "missingApiKey": {
+    "message": "No MineSkin API key. Save one in the extension settings."
+  },
+  "skinFailed": {
+    "message": "MineSkin could not process the skin."
+  },
+  "jobSaveFailed": {
+    "message": "MineSkin accepted the job, but it could not be saved. Check MineSkin before trying again."
+  },
+  "unknownJob": {
+    "message": "MineSkin returned an unknown job status."
+  },
+  "textureLoadFailed": {
+    "message": "Could not retrieve texture/signature data. $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "textureMissing": {
+    "message": "MineSkin did not return texture/signature data. Try fetching the data again."
+  },
+  "cacheSaveFailed": {
+    "message": "Could not save the data. Copy it before refreshing the page."
+  },
+  "queueNoResponse": {
+    "message": "No response from MineSkin. The job may have been accepted — check MineSkin before trying again."
+  },
+  "dataReadFailed": {
+    "message": "Could not retrieve data from MineSkin. Try again."
+  },
+  "accessDenied": {
+    "message": "MineSkin denied access. Check your API key and its permissions."
+  },
+  "rateSeconds": {
+    "message": "MineSkin rate limit reached. Try again in $value$ s.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "rateLimit": {
+    "message": "MineSkin rate limit reached. Wait a moment before trying again."
+  },
+  "requestFailed": {
+    "message": "MineSkin could not process the request (HTTP $value$).",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "launcherLabel": {
+    "message": "MineSkin — skin data and upload"
+  },
+  "closeModal": {
+    "message": "Close MineSkin"
+  },
+  "openSkin": {
+    "message": "Open skin in MineSkin ↗"
+  },
+  "textureLabel": {
+    "message": "Texture (value)"
+  },
+  "signatureLabel": {
+    "message": "Signature"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copyField": {
+    "message": "Copy $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied": {
+    "message": "Copied $value$ to the clipboard.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Could not copy. Copy the selected value manually (Ctrl+C)."
+  },
+  "upload": {
+    "message": "Upload to MineSkin"
+  },
+  "download": {
+    "message": "Download PNG"
+  },
+  "settingsLink": {
+    "message": "Settings / API key ↗"
+  },
+  "readingSkin": {
+    "message": "Loading skin data…"
+  },
+  "sendingSkin": {
+    "message": "Uploading skin to MineSkin…"
+  },
+  "waitingSkin": {
+    "message": "Skin queued in MineSkin. Waiting for the result…"
+  },
+  "receivingSkin": {
+    "message": "Retrieving the result from MineSkin…"
+  },
+  "readyToUpload": {
+    "message": "You can upload the selected skin to MineSkin."
+  },
+  "retryDetails": {
+    "message": "Retry fetching data"
+  },
+  "skinReady": {
+    "message": "Skin ready. Copy the texture and signature or open the MineSkin link."
+  },
+  "connectionLost": {
+    "message": "Connection to the extension was lost. Refresh the page and check MineSkin before trying again."
+  },
+  "selectedSkin": {
+    "message": "NameMC skin: $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "openSettingsFailed": {
+    "message": "Could not open the settings."
+  },
+  "reloadPage": {
+    "message": "Refresh the page after reloading the extension."
+  },
+  "downloadFailed": {
+    "message": "Could not download the skin."
+  },
+  "downloadReloadFailed": {
+    "message": "Could not download the skin. Refresh the page after reloading the extension."
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="optionsTitle">NameMC → MineSkin</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+<main>
+    <h1>NameMC → MineSkin</h1>
+    <p data-i18n="optionsIntro"></p>
+    <form id="settings-form">
+        <label for="api-key" data-i18n="apiKeyLabel"></label>
+        <input id="api-key" type="password" autocomplete="off" spellcheck="false" aria-describedby="key-help" disabled>
+        <p id="key-help" data-i18n="apiKeyHelp"></p>
+        <button id="save" type="submit" data-i18n="save" disabled></button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p><a href="https://account.mineskin.org/keys" target="_blank" rel="noopener noreferrer"
+          data-i18n="createApiKey"></a></p>
+    <p class="note" data-i18n="privacyNote"></p>
+    <hr>
+    <h2 data-i18n="cacheTitle"></h2>
+    <p data-i18n="cacheHelp"></p>
+    <button id="clear-cache" type="button" data-i18n="clearCache" disabled></button>
+    <p id="cache-status" role="status" aria-live="polite"></p>
+</main>
+</body>
+</html>
